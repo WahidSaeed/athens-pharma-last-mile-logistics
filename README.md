@@ -2,6 +2,8 @@
 
 This repository contains a machine learning pipeline developed to predict travel times for pharmaceutical deliveries in Athens, Greece. The project addresses the challenges of urban "last-mile" logistics by accounting for stochastic traffic conditions.
 
+[Link to HTML Notebook](https://wahidsaeed.github.io/athens-pharma-last-mile-logistics/pharma_last_mile.html)
+
 ## Project Overview
 * **Objective:** Predict travel times across 78 pharmacy locations using multi-output regression.
 * **Problem Statement:** Reliable delivery windows are critical for pharmaceutical supply chains where delays impact clinical operations.
