@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data files (Best practice: don't upload large raw datasets to GitHub)
+*.xlsx
+*.csv
+data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
